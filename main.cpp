@@ -68,7 +68,6 @@ private:
 
 
 int main() {
-	setlocale(LC_ALL, "RUSSIAN");
 
 	try {
 		SmartArray arr(5);
