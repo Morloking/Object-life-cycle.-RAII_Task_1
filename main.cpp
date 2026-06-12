@@ -30,9 +30,6 @@ public:
 			throw std::runtime_error("Array is full");
 		}
 	}
-	//prohibition of copying. It's not required for the main code and task, but in theory it should be prohibited -_-
-	SmartArray(const SmartArray&) = delete;
-	SmartArray& operator=(const SmartArray&) = delete;
 
 	//destructor
 	~SmartArray() {
